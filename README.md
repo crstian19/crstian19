@@ -48,7 +48,7 @@
 ![](https://img.shields.io/badge/YAMAHA%20HS5-4B1E78?style=for-the-badge&logo=Yamaha%20Corporation&logoColor=white)
 
 #### Laptop:  
-![](https://img.shields.io/badge/Framework%20Laptop%2013%20Pro-EE2624?style=for-the-badge&logo=&logoColor=white)  
+![](https://img.shields.io/badge/Framework%20Laptop%2013%20Pro-EE2624?style=for-the-badge&logo=framework&logoColor=white)  
 ![](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
 ![](https://img.shields.io/badge/Intel%20Core_Ultra_5_325-0071C5?style=for-the-badge&logo=intel&logoColor=white)
 ![](https://img.shields.io/badge/RAM-16GB-0DBD8B?style=for-the-badge&logo=&logoColor=white)
